@@ -34,10 +34,13 @@ I enjoy programming, solving problems, learning new technologies and building so
 
 ---
 
-## 📚 University Projects
+## 📚 Projects
 
-| Repository | Description | Language |
+| Project / Repository | Description | Language / Tech |
 |---|---|---|
+| [TABLA](https://tabla-plum.vercel.app) | Classic 1v1 Tabla Card Game (Android & iOS/Web) | Java, HTML/CSS/JS |
+| [Color Reflex](https://davor-spasenoski.itch.io/color-reflex) | Fast-Paced Reflex Mobile & Web Game ([iOS/Web](https://color-reflex-gold.vercel.app)) | Java, HTML/CSS/JS |
+| Tetris | Classic Arcade Block Puzzle Game for Android | Java, XML |
 | [Structural Programming](https://github.com/davorspasenoski/Structural-Programming) | C++ Labs & Exam Solutions | C++ |
 | [Object-Oriented Programming](https://github.com/davorspasenoski/Object-Oriented-Programming) | OOP Labs & Exam Solutions | C++ |
 | [Artificial Intelligence](https://github.com/davorspasenoski/Artificial-Intelligence-FINKI) | Python Exam Solutions | Python |
