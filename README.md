@@ -52,10 +52,6 @@ I enjoy programming, solving problems, learning new technologies and building so
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=davorspasenoski&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=davorspasenoski&theme=tokyonight&hide_border=true" />
-</p>
-
 ---
 
 ## 📫 Connect With Me
